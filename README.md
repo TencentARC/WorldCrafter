@@ -32,7 +32,7 @@
 
 ## 🔆 Introduction
 
-- **WorldCrafter ranks #1 among 17 open-weight world models on [WBench-Long](https://meituan-longcat.github.io/WBench/long/#leaderboard), achieving 2.75× the headline score of the runner-up.**
+- **[2026-12-17]**: 🏆 **WorldCrafter ranks 1st** on [WBench-Long](https://meituan-longcat.github.io/WBench/long/#leaderboard) among 17 open-weight world models, achieving 2.75× the headline score of the runner-up.
 - **[2026-11-06]**: Release [**WorldCrafter-Context**](https://huggingface.co/Drexubery/WorldCrafter-Context), a chunk-wise AR video diffusion model with naive context memory and UCPE camera control for developing custom memory mechanisms.
 - **[2026-10-30]**: 🏆 **WorldCrafter-Fast ranks 1st** on [Orbia](https://orbia-bench.github.io/#leaderboard), a comprehensive benchmark for 3D consistency in interactive world models.
 - **[2026-10-28]**: Release a [high-quality subset](https://huggingface.co/datasets/Drexubery/WorldCrafter/tree/main/benchmark) of WorldCrafter's test benchmark: 144 image–prompt pairs for first-person exploration and third-person subject following.
